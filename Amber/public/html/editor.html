@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <base href="http://localhost:5000/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="common.css" />
+    <link rel="stylesheet" href="amber.css" />
+    <link rel="stylesheet" href="repos.css" />
+    <link rel="stylesheet" href="editor.css" />
+    <link rel="stylesheet" href="alert.css" />
+    <link rel="stylesheet" href="modal.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/mode/clike/clike.min.js"></script>
+
+    <title>Эдитор</title>
+</head>
+
+<body>
+    <header>
+        <a href="/home">Главное меню</a>
+        <a href="/repo">| Ваши проекты</a>
+        <a href="/profile">| Профиль</a>
+    </header>
+    <main class="dialog-window regular-page">
+        <section id="file-manager" class="dialog-window vertical-box files-window">
+            <!-- <div  class="fade-in-fast" style="width: 100%; height: 100%;"> -->
+            <ul id="back">
+            </ul>
+            <ul id="d_list">
+            </ul>
+            <ul id="f_list">
+            </ul>
+            <button id="delete-dir-btn">Удалить директорию</button>
+            <!-- </div> -->
+
+            <div class="create-controls">
+                <input type="text" id="new-item-name" placeholder="Создать файл/директорию" />
+                <div class="create-buttons">
+                    <button id="create-file-btn" aria-label="Создать файл">
+                        <img src="image/file_q.png" alt="Файл" class="icon">
+                    </button>
+                    <button id="create-dir-btn" aria-label="Создать директорию">
+                        <img src="image/folder_q.png" alt="Директория" class="icon">
+                    </button>
+                </div>
+            </div>
+        </section>
+        <section class="dialog-window vertical-box editor-window">
+            <div class="file-content-container">
+                <div>
+                    <textarea id="file-content" placeholder="Выберете файл" readonly></textarea>
+                </div>
+                <div>
+                    <button id="save-file-btn" style="display: none;">Сохранить изменения</button>
+                    <button id="run-project-btn">Запустить проект</button>
+                    <button id="delete-file-btn" style="display: none;">Удалить файл</button>
+                    <button id="download-btn">Скачать проект</button>
+                    <button id="showModalBtn"> Настройки </button>
+                </div>
+            </div>
+            <div class="console-window">
+                <textarea id="console" readonly></textarea>
+            </div>
+        </section>
+    </main>
+    <div class="overlay" id="overlay">
+        <div class="modal">
+            <button class="close-btn" id="closeModalBtn">&times;</button>
+            <h2>Настройки</h2>
+            <form id="settings-form">
+                <div class="form-group">
+                    <label>
+                        <input type="radio" name="visibility" value="public"> Публичный
+                    </label>
+                    <label>
+                        <input type="radio" name="visibility" value="private" checked> Приватный
+                    </label>
+                </div>
+
+                <!-- <div class="form-group">
+                    <label for="new-owner">Новый владелец:</label>
+                    <input type="text" id="new-owner" name="newOwner" placeholder="Введите имя нового владельца">
+                </div>
+
+                <button type="submit">Передать права</button> -->
+
+                <!-- <div id="viewers-section" class="form-group">
+                    <h3>Просматривающие</h3>
+                    <input type="text" id="viewer-input" placeholder="Имя пользователя для добавления">
+                    <button type="button" id="add-viewer-btn">Добавить</button>
+                    <ul id="viewers-list">
+                    </ul>
+                </div> -->
+                <button type="button" id="delete-rep-btn">Удалить репозиторий</button>
+            </form>
+        </div>
+    </div>
+    <div id="customAlert" class="alert-overlay hidden fade-in-fast">
+        <div class="alert-content">
+            <h3>Сообщение</h3>
+            <p id="alertMessage">Это кастомный алерт</p>
+            <button id="alertOkBtn">OK</button>
+        </div>
+    </div>
+</body>
+<script type="module" src="js/editor.js" defer></script>
+<script type="module" src="js/amber-modal.js" defer></script>
+
+</html>

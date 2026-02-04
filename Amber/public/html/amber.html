@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <base href="http://localhost:5000/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="common.css" />
+    <link rel="stylesheet" href="amber.css" />
+    <link rel="stylesheet" href="auth-overlay.css" />
+    <link rel="stylesheet" href="modal.css" />
+    <link rel="stylesheet" href="alert.css" />
+    <title>Amber</title>
+</head>
+
+<body>
+    <header id="header">
+        <a href="/home">Главное меню</a>
+        <a href="/repo">| Ваши проекты</a>
+        <a href="/profile">| Профиль</a>
+    </header>
+    <main>
+        <div class="dialog-window home-page">
+            <div class="dialog-window width-half-screen">
+                <img src="favicon.ico" alt="Amber logo" class="fade-in" style="width: 300px; height: auto;" />
+            </div>
+            <div class="dialog-window width-half-screen">
+                <section class="vertical-box">
+                    <h1 class="logo-text" >A M B E R</h1>
+                    <!-- <div class="dialog-box fade-in-fast" style="background-color: #111;"> -->
+                    <p class="subtitle">Онлайн редактор кода</p>
+                    <div>
+                        <button id="showModalBtn" class="login-btn"> Войти </button>
+                        <a href="amberSignup" aria-label="Зарегистрироваться">
+                            <button class="login-btn"> Зарегистрироваться </button>
+                        </a>
+                    </div>
+                    <!-- </div> -->
+                </section>
+            </div>
+        </div>
+        <div class="dialog-window description-page vertical-box">
+            <div class="features-list">
+                <p class="feature-item">> 📁 Создавайте свои .NET проекты</p>
+                <p class="feature-item">> ▶️ Запускайте их прямо тут</p>
+                <p class="feature-item">> 🚀 И они, омагад, запускаются на сервере!</p>
+
+                <p class="feature-item">> 🔗 Делитесь своими наработками с другими пользователями!</p>
+                <p class="feature-item">> 💻 Работайте на нескольких устройствах!</p>
+                <p class="feature-item highlight">> 🎁 И всё БЕСПЛАТНО!</p>
+                <div class="papich-image">
+                    <img src="image/papich_FREE.jpg" alt="БЕСПЛАТНО" />
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <footer>все права зарегистрированы, кто будет абузить систему или хоть что-то сворует - я вас найду и расчленю</footer>
+
+    <!-- overlay -->
+    <div class="overlay" id="overlay">
+        <div class="modal">
+            <button class="close-btn" id="closeModalBtn">&times;</button>
+            <h2>Вход</h2>
+            <form action="signin" method="post" id="sign-in">
+                <input id="input-login" type="text" name="login" placeholder="Логин"/>
+                <input id="input-password" type="password" name="password" placeholder="Пароль"/>
+                <button type="submit" id="action-btn">Войти</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="customAlert" class="alert-overlay hidden fade-in-fast">
+        <div class="alert-content">
+            <h3>Сообщение</h3>
+            <p id="alertMessage">Это кастомный алерт</p>
+            <button id="alertOkBtn">OK</button>
+        </div>
+    </div>
+</body>
+<script type="module" src="js/amber-modal.js"></script>
+<script type="module" src="js/signin.js"></script>
+<script type="module" src="js/main_page.js"></script>
+
+</html>

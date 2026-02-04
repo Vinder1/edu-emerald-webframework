@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <base href="http://localhost:5000/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="common.css" />
+    <link rel="stylesheet" href="amber.css" />
+    <link rel="stylesheet" href="auth-overlay.css" />
+    <link rel="stylesheet" href="modal.css" />
+    <link rel="stylesheet" href="alert.css" />
+    <title>Amber</title>
+</head>
+
+<body>
+    <main>
+        <div class="dialog-window service-page vertical-box">
+            <div class="modal">
+                <h2>Регистрация</h2>
+                <form action="signup" method="post" id="sign-up">
+                    <input id="input-login" type="text" name="login" placeholder="Логин" required/>
+                    <input id="input-name" type="text" name="name" placeholder="Имя" required />
+                    <input id="input-password" type="password" name="password" placeholder="Пароль" required/>
+                    <button type="submit" id="action-btn">Зарегистрироваться</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    <div id="customAlert" class="alert-overlay hidden fade-in-fast">
+        <div class="alert-content">
+            <h3>Сообщение</h3>
+            <p id="alertMessage">Это кастомный алерт</p>
+            <button id="alertOkBtn">OK</button>
+        </div>
+    </div>
+</body>
+<script type="module" src="js/amber-modal.js"></script>
+<script type="module" src="js/signup.js"></script>
+
+</html>

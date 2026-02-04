@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <base href="http://localhost:5000/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="common.css" />
+    <link rel="stylesheet" href="amber.css" />
+    <link rel="stylesheet" href="repos.css" />
+    <link rel="stylesheet" href="editor.css" />
+    <link rel="stylesheet" href="alert.css" />
+    <link rel="stylesheet" href="modal.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/mode/clike/clike.min.js"></script>
+
+    <title>Эдитор</title>
+</head>
+
+<body>
+    <header>
+        <a href="/home">Главное меню</a>
+        <a href="/repo">| Ваши проекты</a>
+        <a href="/profile">| Профиль</a>
+    </header>
+    <main class="dialog-window regular-page">
+        <section id="file-manager" class="dialog-window vertical-box files-window">
+            <ul id="back">
+            </ul>
+            <ul id="d_list">
+            </ul>
+            <ul id="f_list">
+            </ul>
+
+        </section>
+        <section class="dialog-window vertical-box editor-window">
+            <div class="file-content-container">
+                <div>
+                    <textarea id="file-content" placeholder="Выберете файл" readonly></textarea>
+                </div>
+            </div>
+            <div class="console-window">
+                <textarea id="console" readonly></textarea>
+            </div>
+        </section>
+    </main>
+    <div id="customAlert" class="alert-overlay hidden fade-in-fast">
+        <div class="alert-content">
+            <h3>Сообщение</h3>
+            <p id="alertMessage">Это кастомный алерт</p>
+            <button id="alertOkBtn">OK</button>
+        </div>
+    </div>
+</body>
+<script type="module" src="js/show.js" defer></script>
+
+</html>

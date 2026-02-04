@@ -1,0 +1,23 @@
+#save-btn {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: green;
+    color: black;
+    border-radius: 5px;
+    border-color: lightgreen;
+    cursor: pointer;
+}
+
+#delete-btn {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: red;
+    color: black;
+    border-radius: 5px;
+    border-color: pink;
+    cursor: pointer;
+}
+
+.input {
+    border-color: green;
+}

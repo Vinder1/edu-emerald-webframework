@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <base href="http://localhost:5000/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="common.css" />
+    <link rel="stylesheet" href="amber.css" />
+    <link rel="stylesheet" href="repos.css" />
+    <link rel="stylesheet" href="modal.css" />
+    <link rel="stylesheet" href="alert.css" />
+    <title>Ваши проекты</title>
+</head>
+
+<body>
+    <header>
+        <a href="/home">Главное меню</a>
+        <a href="/repo">| Ваши проекты</a>
+        <a href="/profile">| Профиль</a>
+    </header>
+    <main class="dialog-window regular-page">
+        <section class="dialog-window vertical-box width-half-screen">
+            <div id="directories" class="dialog-box fade-in-fast">
+                <h2>Ваши проекты</h2>
+                <ul id="list">
+                </ul>
+            </div>
+            <div id="directories" class="dialog-box">
+                <button id="showModalBtn" class="login-btn"> + </button>
+            </div>
+        </section>
+        <section class="dialog-window vertical-box width-half-screen">
+            <h1 id="logo" class="logo-text" style="font-weight: 400; font-size: 3rem;">Добро пожаловать, пользователь!</h1>
+            <img src="image/catProger-noback.png" alt="funny cat lol" class="fade-in" style="width: 300px; height: auto;" />
+        </section>
+    </main>
+
+    <div class="overlay" id="overlay">
+        <div class="modal">
+            <button class="close-btn" id="closeModalBtn">&times;</button>
+            <h2>Новый проект</h2>
+            <form action="newproj" method="post" id="newproj">
+                <input id="input-name" type="text" name="name" placeholder="Имя"/>
+                <button type="submit" id="action-btn">Создать</button>
+            </form>
+        </div>
+    </div>
+    <div id="customAlert" class="alert-overlay hidden fade-in-fast">
+        <div class="alert-content">
+            <h3>Сообщение</h3>
+            <p id="alertMessage">Это кастомный алерт</p>
+            <button id="alertOkBtn">OK</button>
+        </div>
+    </div>
+</body>
+<script type="module" src="js/repos.js"></script>
+<script type="module" src="js/amber-modal.js"></script>
+<script type="module" src="js/createProject.js"></script>
+
+</html>

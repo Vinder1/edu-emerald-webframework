@@ -1,0 +1,224 @@
+#file-manager {
+    /*
+    background-color: yellow;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    margin: 30px;
+    padding: 3px;
+    backdrop-filter: blur(5px);
+    */
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+    flex-direction: column;
+    overflow-y: auto;
+    height: 100%;
+    padding: 10px;
+    margin: 0px;
+    background-color: #f0fff1;
+    border: 1px solid #0000004d;
+}
+
+.files-window {
+    width: 20vw;
+}
+
+.dialog-window.editor-window {
+    justify-content: flex-start;
+    align-items: stretch;
+    flex-direction: column;
+    height: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.editor-window {
+    width: 80vw;
+    display: flex;
+}
+
+.console-window {
+    width: 98%;
+    height: 100px;
+    margin-top: auto;
+}
+
+#console {
+    background-color: black;
+    color: white;
+    width: 100%;
+    height: 100%;
+    /* height: 100%; */
+    resize: none;
+}
+
+.file-content-container {
+    width: 98%;
+    flex: 0.5;
+    /* height: 80%; */
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid red;
+    border-radius: 10px;
+    background-color: #fff8f0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+#file-content {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    font-family: monospace;
+    resize: vertical;
+}
+
+#save-file-btn {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: green;
+    color: white;
+    border-radius: 3px;
+    border-color: lightgreen;
+    cursor: pointer;
+}
+
+#run-project-btn {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: blue;
+    color: white;
+    border-radius: 3px;
+    border-color: aqua;
+    cursor: pointer;
+}
+
+#delete-file-btn,
+#delete-dir-btn,
+#delete-rep-btn {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: red;
+    color: white;
+    border-radius: 3px;
+    border-color: pink;
+    cursor: pointer;
+}
+
+#download-btn {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: yellow;
+    color: black;
+    border-radius: 3px;
+    border-color: lightyellow;
+    cursor: pointer;
+}
+
+#showModalBtn {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: aquamarine;
+    color: black;
+    border-radius: 3px;
+    border-color: white;
+    cursor: pointer;
+}
+
+
+/* li {
+    list-style-image: url("image/folder.png");
+} */
+
+/* li.file {
+    list-style-image: url("image/file.png");
+} */
+
+.create-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+}
+
+#new-item-name {
+    padding: 5px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.create-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+#create-file-btn, #create-dir-btn {
+    padding: 5px;
+    cursor: pointer;
+    border: 1px solid #999;
+    border-radius: 3px;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+}
+
+#create-file-btn:hover, #create-dir-btn:hover {
+    background-color: #e0e0e0;
+}
+
+/* Скрытие элемента */
+.hidden {
+    display: none;
+}
+
+/* Для переключателей */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+/* Для переключателей visibility */
+.form-group label {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+/* Для списка просматривающих */
+#viewers-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+#viewers-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    border-bottom: 1px solid #ccc;
+}
+
+.remove-viewer-btn {
+    color: red;
+    cursor: pointer;
+    background: none;
+    border: none;
+    font-size: 1.2em;
+}
